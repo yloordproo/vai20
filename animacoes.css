@@ -1,0 +1,15 @@
+/* Começa invisível, um pouco abaixo e levemente girado */
+.revela-scroll {
+  opacity: 0;
+  transform: translateY(50px) scale(0.98) rotate(3deg);
+  transition: 
+    opacity 0.8s ease,
+    transform 1s cubic-bezier(0.25, 1, 0.5, 1);
+  will-change: opacity, transform;
+}
+
+/* Quando entra na tela */
+.revela-scroll.visivel {
+  opacity: 1;
+  transform: translateY(0) scale(1) rotate(0deg);
+}
